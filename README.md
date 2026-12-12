@@ -4,11 +4,11 @@ Declarative system configuration for finix, an experimental Nix-based operating 
 
 Overview
 
-• OS: finix
-• Init System: finit
-• Seat Manager: seatd
-• Device Manager: mdevd
-• Window Manager / Compositor: niri
+* OS: finix
+* Init System: finit
+* Seat Manager: seatd
+* Device Manager: mdevd
+* Window Manager / Compositor: niri
 
 Repository Structure
 ```text
@@ -29,5 +29,5 @@ finix
 
 Notes
 
-• niri.nix was AI-generated.
-• fonts.nix was AI-generated.
+* niri.nix was AI-generated.
+* fonts.nix was AI-generated.
