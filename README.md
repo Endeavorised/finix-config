@@ -1,8 +1,8 @@
-My finix Configuration
+# My finix Configuration
 
-Declarative system configuration for finix, an experimental Nix-based operating system using finit as PID 1.
+## Declarative system configuration for finix, an experimental Nix-based operating system using finit as PID 1.
 
-Overview
+## Overview
 
 * OS: finix
 * Init System: finit
@@ -10,7 +10,7 @@ Overview
 * Device Manager: mdevd
 * Window Manager / Compositor: niri
 
-Repository Structure
+## Repository Structure
 ```text
 finix
 ├── flake.nix
@@ -27,7 +27,7 @@ finix
 ```
 
 
-Notes
+## Notes
 
 * niri.nix was AI-generated.
 * fonts.nix was AI-generated.
